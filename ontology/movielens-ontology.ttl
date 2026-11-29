@@ -238,3 +238,49 @@ mlo:originalLanguage rdfs:subPropertyOf schema:inLanguage .
 mlo:ratingValue      rdfs:subPropertyOf schema:ratingValue .
 mlo:createdAt        rdfs:subPropertyOf dcterms:created .
 mlo:tagLabel         rdfs:subPropertyOf skos:prefLabel .
+
+# English descriptions of object properties
+
+mlo:hasGenre
+    rdfs:comment "Links a movie to one of the genres assigned to it in MovieLens."@en .
+
+mlo:directedBy
+    rdfs:comment "Links a movie to a person who directed it."@en .
+
+mlo:directed
+    rdfs:comment "Links a person to a movie they directed."@en .
+
+mlo:countryOfOrigin
+    rdfs:comment "Links a movie to one of its countries of origin as recorded in Wikidata."@en .
+
+mlo:originalLanguage
+    rdfs:comment "Links a movie to one of its original languages as recorded in Wikidata."@en .
+
+mlo:citizenOf
+    rdfs:comment "Links a person to a country of which they are a citizen."@en .
+
+mlo:usesTag
+    rdfs:comment "Identifies the tag that a user applied to a movie in a particular tag assignment."@en .
+
+# English descriptions of datatype properties
+
+mlo:title
+    rdfs:comment "The movie title extracted from the MovieLens title field, with the release year removed."@en .
+
+mlo:releaseYear
+    rdfs:comment "The year of release extracted from the MovieLens title field."@en .
+
+mlo:imdbId
+    rdfs:comment "The IMDb title identifier for a movie, including the tt prefix."@en .
+
+mlo:createdAt
+    rdfs:comment "The time at which a user rated a movie or assigned a tag to it."@en .
+
+mlo:tagLabel
+    rdfs:comment "The text of a user-supplied MovieLens tag, converted to lower case."@en .
+
+mlo:name
+    rdfs:comment "The person's name as recorded in Wikidata."@en .
+
+mlo:birthDate
+    rdfs:comment "The person's date of birth, stored as an xsd:dateTime value."@en .
